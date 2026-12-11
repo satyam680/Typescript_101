@@ -1,0 +1,25 @@
+{
+  "name": "typescript_101",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/basics.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "start": "node dist/basics.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/satyam680/Typescript_101.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/satyam680/Typescript_101/issues"
+  },
+  "homepage": "https://github.com/satyam680/Typescript_101#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
